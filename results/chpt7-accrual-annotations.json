@@ -1,0 +1,304 @@
+[
+  {
+    "contexts": {
+      "CC2": "U",
+      "CC3": "U"
+    },
+    "note": "Boltzmann averaging is discussed as necessary but insufficient. The two sentences frame the proposed scheme against prior work and leave WJH implementation unclear."
+  },
+  {
+    "contexts": {
+      "CC6": "U",
+      "CC7": "U",
+      "CC8": "U"
+    },
+    "note": "General claims about chemical-shift reliability and prior applications of DFT. The clustered citations leave the use of WJH in this study unclear."
+  },
+  {
+    "contexts": {
+      "CC19": "P",
+      "CC20": "P"
+    },
+    "note": "Both sentences attribute NMR calculations to the WJH general procedure. The second gives computational details for the same workflow."
+  },
+  {
+    "contexts": {
+      "CC35": "O",
+      "CC36": "O"
+    },
+    "note": "Both sentences concern basis-set choices. They supply evidence about distinct basis-set applications within a calculation, with no averaging claim."
+  },
+  {
+    "contexts": {
+      "CC50": "U",
+      "CC51": "O",
+      "CC52": "U"
+    },
+    "note": "The contexts describe conformational dynamics, define MAE, and point to a prediction protocol. The protocol pointer leaves adoption unspecified."
+  },
+  {
+    "contexts": {
+      "CC75": "Z",
+      "CC76": "Z"
+    },
+    "note": "Both report the same Boltzmann-weighted chemical-shift calculation; CC76 adds the source of the weights."
+  },
+  {
+    "contexts": {
+      "CC85": "U",
+      "CC86": "O",
+      "CC87": "O"
+    },
+    "note": "General NMR precedent followed by two near-duplicate acceptable-error thresholds. The thresholds concern fit assessment."
+  },
+  {
+    "contexts": {
+      "CC100": "U",
+      "CC101": "U"
+    },
+    "note": "Both concern observed shifts and their interpretation. The sentences do not establish WJH computational use."
+  },
+  {
+    "contexts": {
+      "CC119": "P",
+      "CC120": "O"
+    },
+    "note": "The authors report an analogous procedure with modifications and different software. The GIAO sentence describes a calculation substep and does not identify averaging."
+  },
+  {
+    "contexts": {
+      "CC123": "O",
+      "CC124": "O"
+    },
+    "note": "Both report computing Boltzmann populations using free energies. The sentences leave open whether any chemical shifts were averaged with those populations."
+  },
+  {
+    "contexts": {
+      "CC135": "P",
+      "CC136": "O",
+      "CC137": "O",
+      "CC138": "O",
+      "CC139": "O"
+    },
+    "note": "CC135 broadly attributes NMR prediction to WJH. The other contexts describe shift conversion and fit thresholds, with repetition within each topic."
+  },
+  {
+    "contexts": {
+      "CC149": "O",
+      "CC150": "O"
+    },
+    "note": "The sentences report shift calculations and selection of conformers above a population threshold. The threshold does not describe averaging."
+  },
+  {
+    "contexts": {
+      "CC151": "O",
+      "CC152": "O"
+    },
+    "note": "The sentences repeat the population threshold and describe shift calculations with different solvent settings. Averaging remains unspecified."
+  },
+  {
+    "contexts": {
+      "CC156": "O",
+      "CC157": "U"
+    },
+    "note": "One sentence reports an NMR calculation at a specified level; the other concerns structural building blocks. The scope of WJH use beyond the calculation is unclear."
+  },
+  {
+    "contexts": {
+      "CC160": "O",
+      "CC161": "O",
+      "CC162": "O"
+    },
+    "note": "Energy corrections and shift conversion are described. CC161 and CC162 provide details of the same linear-regression scaling procedure."
+  },
+  {
+    "contexts": {
+      "CC166": "U",
+      "CC167": "U"
+    },
+    "note": "Both call Boltzmann weighting the standard approach. This repeats a background claim without reporting that this publication used WJH averaging."
+  },
+  {
+    "contexts": {
+      "CC169": "U",
+      "CC170": "O"
+    },
+    "note": "CC169 lists prior applications. CC170 reports choosing Boltzmann weighting for ISiCLE, with the cited source supplying a theoretical rationale; WJH implementation is unclear."
+  },
+  {
+    "contexts": {
+      "CC183": "O",
+      "CC184": "O",
+      "CC185": "O"
+    },
+    "note": "The sentences cover conformer generation, fitting, and averaging of RQC values during fitting. They do not establish the WJH chemical-shift averaging step."
+  },
+  {
+    "contexts": {
+      "CC186": "O",
+      "CC187": "Z"
+    },
+    "note": "CC186 describes the upstream GIAO calculation. CC187 directly attributes Boltzmann weighting of the resulting tensors to the published procedure."
+  },
+  {
+    "contexts": {
+      "CC196": "O",
+      "CC197": "O"
+    },
+    "note": "Geometry optimization and fit assessment concern separate steps. The grouped references leave some source attribution uncertain."
+  },
+  {
+    "contexts": {
+      "CC207": "O",
+      "CC208": "O"
+    },
+    "note": "Both describe shift calculations for low-energy conformers using GIAO. Details vary, but neither sentence specifies weighted averaging."
+  },
+  {
+    "contexts": {
+      "CC210": "O",
+      "CC211": "O"
+    },
+    "note": "Both describe GIAO shift calculations. CC211 adds a population cutoff, which gives no direct evidence of weighted averaging."
+  },
+  {
+    "contexts": {
+      "CC212": "P",
+      "CC213": "O",
+      "CC214": "O"
+    },
+    "note": "The broad protocol attribution supports protocol use. The reported MAE and shielding calculation supply details of other steps."
+  },
+  {
+    "contexts": {
+      "CC223": "U",
+      "CC224": "U"
+    },
+    "note": "Both describe general applications of computational methods. Neither sentence identifies an application of WJH in this publication."
+  },
+  {
+    "contexts": {
+      "CC232": "O",
+      "CC233": "O",
+      "CC234": "O",
+      "CC235": "O",
+      "CC236": "U",
+      "CC237": "U"
+    },
+    "note": "The publication reports an NMR calculation with clustered attribution. The three error-threshold sentences repeat one criterion. The final sentences describe general precedent."
+  },
+  {
+    "contexts": {
+      "CC255": "P",
+      "CC256": "Z"
+    },
+    "note": "CC255 reports adopting Hoye’s protocol; CC256 explicitly describes adapted Boltzmann averaging. The broad and step-specific routes converge, with shared provenance in one workflow."
+  },
+  {
+    "contexts": {
+      "CC292": "U",
+      "CC293": "O"
+    },
+    "note": "One sentence discusses limitations of prior approaches. The other reports applying comparable NMR analyses, with multi-source attribution and no averaging statement."
+  },
+  {
+    "contexts": {
+      "CC298": "U",
+      "CC401": "U"
+    },
+    "note": "Exact duplicate background sentence. It supplies one repeated general statement about solution NMR."
+  },
+  {
+    "contexts": {
+      "CC311": "O",
+      "CC312": "O"
+    },
+    "note": "The two sentences report using MAE and interpreting the resulting values. Both concern the same goodness-of-fit assessment."
+  },
+  {
+    "contexts": {
+      "CC317": "O",
+      "CC318": "O"
+    },
+    "note": "Both describe the same fit statistics. CC318 supplies definitions and formulas for the measures applied in CC317."
+  },
+  {
+    "contexts": {
+      "CC324": "O",
+      "CC325": "O"
+    },
+    "note": "The sentences concern theoretical NMR calculations and conformational search. Neither sentence identifies averaging as the adopted step."
+  },
+  {
+    "contexts": {
+      "CC331": "O",
+      "CC332": "U",
+      "CC333": "U",
+      "CC334": "O"
+    },
+    "note": "CC331 mentions averaged shifts in the comparison of predictions against data. CC334 reinforces MAE as the attributed operation; the sentences do not establish whose averaging procedure was used. CC332 and CC333 concern unrelated biological methods."
+  },
+  {
+    "contexts": {
+      "CC335": "O",
+      "CC336": "O"
+    },
+    "note": "The contexts describe conformer prediction and validation. The published script is tied to geometry validation, with no evidence identifying it as Script D."
+  },
+  {
+    "contexts": {
+      "CC343": "U",
+      "CC344": "U"
+    },
+    "note": "One sentence recommends a workflow and the other notes possible automation. Neither reports adoption or script execution."
+  },
+  {
+    "contexts": {
+      "CC347": "U",
+      "CC348": "U",
+      "CC349": "O",
+      "CC350": "O",
+      "CC351": "U",
+      "CC352": "U",
+      "CC353": "O"
+    },
+    "note": "The contexts document reference data, initial geometries, method background, and benchmark comparisons. The study reports weighting and compares results to WJH; the sentences leave use of the WJH averaging procedure unclear."
+  },
+  {
+    "contexts": {
+      "CC357": "P",
+      "CC358": "P"
+    },
+    "note": "Both describe the same Willoughby-based in silico assignment. CC358 specifies modified shift calculations and adds no averaging evidence."
+  },
+  {
+    "contexts": {
+      "CC365": "Z",
+      "CC366": "O"
+    },
+    "note": "CC365 reports averaging shielding values. CC366 identifies modified scripts for geometry validation, a separate operation."
+  },
+  {
+    "contexts": {
+      "CC390": "P",
+      "CC391": "O"
+    },
+    "note": "CC390 broadly attributes a chemical-shift calculation to prior work. CC391 describes a conformational-search step without identifying averaging."
+  },
+  {
+    "contexts": {
+      "CC394": "O",
+      "CC395": "O",
+      "CC396": "O",
+      "CC397": "O"
+    },
+    "note": "CC394 cites WJH while describing the combined workflow. CC395 and CC396 distinguish scaling factors from the averaging operation, and CC397 identifies scaling factors explicitly. The attribution of averaging in CC394 is ambiguous."
+  },
+  {
+    "contexts": {
+      "CC399": "O",
+      "CC400": "Z"
+    },
+    "note": "Population calculation supplies inputs for the averaging described in CC400. The sentences are linked stages, and the attribution for the averaging statement is shared across several references."
+  }
+]

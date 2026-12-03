@@ -1,0 +1,90 @@
+\documentclass[border=12pt,multi=tikzpicture]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{supportgreen}{HTML}{17634F}
+\definecolor{attackred}{HTML}{B71919}
+\definecolor{strictblue}{HTML}{284A73}
+
+\tikzset{
+    every picture/.style={font=\large},
+    claim/.style={draw=black,line width=1.2pt,rounded corners=8pt,fill=white,
+        minimum width=2.55cm,minimum height=1.15cm,align=center,inner xsep=10pt},
+    support/.style={claim,draw=supportgreen,fill=supportgreen!8},
+    attack/.style={claim,draw=attackred,fill=attackred!8},
+    exception/.style={claim,draw=strictblue,fill=strictblue!7},
+    flow/.style={-{Stealth[length=8pt,width=8pt]},line width=1.3pt},
+    undercut/.style={{Bar[width=13pt]}-,line width=1.3pt},
+    relation/.style={font=\itshape\normalsize}
+}
+
+\newcommand{\usechain}{%
+    \node[claim] (cite) at (0,0) {$\mathrm{Cite}(y,x)$};
+    \node[claim] (protocol) at (4.1,0) {$\mathrm{Use}(y,x)$};
+    \node[claim] (step) at (10.3,0) {$\mathrm{Use}(y,z)$};
+    \node[claim] (up) at (14.8,0) {$\mathrm{UP}(z,y)$};
+    \draw[flow] (cite.east) -- node[below=4pt] {$r_{2a}(y,x)$} (protocol.west);
+    \draw[flow] (protocol.east) -- node[below=4pt,align=center]
+        {$r_4(y,x,z)$\\[-2pt]{\normalsize with $\mathrm{Use}(x,z)$}} (step.west);
+    \draw[flow] (step.east) -- node[below=4pt] {$r_{2b}(y,z)$} (up.west);
+}
+\newcommand{\boltzmann}[1]{%
+    \node[support] (averaging) at (#1,2.7) {$\mathrm{StepScopedToBoltzmann}(y,x)$};
+    \draw[flow,supportgreen] (averaging.south) --
+        node[relation,right=4pt] {supports} (step.north);
+}
+\newcommand{\protocolsupport}{%
+    \node[support] (level) at (4.1,2.7) {$\mathrm{ProtocolLevelCitation}(y,x)$};
+    \draw[flow,supportgreen] (level.south) --
+        node[relation,right=4pt] {supports} (protocol.north);
+}
+\newcommand{\otherstep}[1]{%
+    \node[attack] (other) at (#1,-2.65)
+        {$b_1(y,x,z):\quad\mathrm{ScopedToOtherSteps}(y,x,z)
+            \Rightarrow\neg\mathrm{Use}(y,z)$};
+    \draw[flow,attackred] (other.north -| step.center) --
+        node[relation,right=4pt] {rebuts} (step.south);
+}
+
+\begin{document}
+
+% 1. A separate averaging citation makes the other-step rebuttal inapplicable.
+\begin{tikzpicture}
+    \usechain
+    \boltzmann{10.3}
+    \otherstep{8.5}
+    \node[exception] (joint) at (6.5,-5.4) {
+        $\begin{gathered}
+          \text{Separate citation occurrences}\\[3pt]
+          \mathrm{StepScopedToBoltzmann}(y,x)
+             \land\mathrm{ScopedToOtherSteps}(y,x,z)
+             \to \neg b_1(y,x,z)
+        \end{gathered}$};
+    \draw[undercut,strictblue] (other.south -| joint.center) --
+        node[relation,right=4pt] {undercuts} (joint.north);
+\end{tikzpicture}
+
+% 2. Protocol-level support and direct step support converge through r4.
+\begin{tikzpicture}
+    \usechain
+    \protocolsupport
+    \boltzmann{10.3}
+\end{tikzpicture}
+
+% 3. Protocol-level support coexists with a rebuttal of use of the step.
+\begin{tikzpicture}
+    \usechain
+    \protocolsupport
+    \otherstep{8.5}
+\end{tikzpicture}
+
+% 4. The introduction-only undercutter targets the indirect route.
+\begin{tikzpicture}
+    \usechain
+    \boltzmann{10.3}
+    \node[attack] (intro) at (2.05,2.7)
+        {$u_3(y,x):\quad\mathrm{IntroOnly}(y,x)\Rightarrow\neg r_{2a}(y,x)$};
+    \coordinate (r2a) at (2.05,0.12);
+    \draw[undercut,attackred] (r2a) --
+        node[relation,left=4pt] {undercuts} (intro.south);
+\end{tikzpicture}
+\end{document}

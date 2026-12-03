@@ -1,0 +1,35 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{attackred}{HTML}{B71919}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\Large,
+    claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,
+        minimum width=3.1cm,minimum height=1.35cm,fill=white,
+        align=center,inner xsep=11pt},
+    rules/.style={draw=black!60,line width=1pt,rounded corners=8pt,
+        fill=black!5,inner sep=14pt},
+    flow/.style={-{Stealth[length=9pt,width=9pt]},line width=1.4pt}
+]
+\node[claim] (premise) at (0,0)
+    {$\substack{\mathrm{Use}(y,x)\,\land\\\mathrm{Use}(x,z)}$};
+\node[claim] (use) at (9,0) {$\mathrm{Use}(y,z)$};
+\node[claim] (up) at (14.25,0) {$\mathrm{UP}(z,y)$};
+\draw[flow] (premise.east) -- node[below=5pt] {$r_4(y,x,z)$} (use.west);
+\draw[flow] (use.east) -- node[below=5pt] {$r_{2b}(y,z)$} (up.west);
+
+\node[claim,draw=attackred,fill=attackred!8,inner sep=14pt] (rebuttal) at (6.7,2.85)
+    {$b_1(y,x,z):\quad
+      \mathrm{ScopedToOtherSteps}(y,x,z)\Rightarrow\neg\mathrm{Use}(y,z)$};
+\draw[flow,attackred,dashed] (rebuttal.south -| use.center)
+    -- node[right=6pt,font=\itshape] {rebuts} (use.north);
+
+\node[rules] at (7.125,-2.45) {$\begin{aligned}
+    r_4(y,x,z):\quad &
+        \mathrm{Use}(y,x)\land\mathrm{Use}(x,z)\Rightarrow\mathrm{Use}(y,z)\\[5pt]
+    r_{2b}(y,z):\quad &\mathrm{Use}(y,z)\Rightarrow\mathrm{UP}(z,y)
+\end{aligned}$};
+\end{tikzpicture}
+\end{document}
