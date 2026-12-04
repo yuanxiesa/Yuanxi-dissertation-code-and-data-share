@@ -19,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_METADATA = ROOT / 'data/DOI-10-13012-b2idb-4610831_v3/Willoughby2014_286citing_publications.csv'
 DEMO_DOIS = ['10.1002/chir.23189', '10.1002/mrc.5234', '10.1002/mrc.4130',
              '10.1002/anie.201706532', '10.1007/s12272-020-01277-4']
-DIAGRAMS = {'Aware': 'AwareOfProblem Defeat Diagram.png',
-            'Review': 'Review Defeat Diagram.png', 'IntroOnly': 'IntroOnly Defeat Diagrm.png'}
+DIAGRAMS = {'Aware': 'awareness.png',
+            'Review': 'review.png', 'IntroOnly': 'introduction-only.png'}
 
 
 def escape(text):
@@ -54,7 +54,7 @@ def card_tex(row, metadata):
                           'Publication ' + publication_label + ' (DOI:')
                 for m in messages]
     title = html.unescape(re.sub(r'<[^>]+>', '', metadata['Title']))
-    images = [ROOT / 'img' / name for flag, name in DIAGRAMS.items() if row[flag] == 'y']
+    images = [ROOT / 'output/defeasible-reasoning-v1' / name for flag, name in DIAGRAMS.items() if row[flag] == 'y']
     if images:
         visualization = '\n\\par\\vspace{6pt}\n'.join(
             r'\includegraphics[width=\linewidth]{\detokenize{' + str(p) + '}}' for p in images)

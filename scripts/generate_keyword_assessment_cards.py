@@ -132,7 +132,7 @@ mark.reducing {{ background: #dceee2; color: #164a38; }}
 
 def reasoning_tex(contexts):
     """Select schema figures from lexical cues and label their evidential scope."""
-    figure_dir = ROOT / "dissertation/img/defeasible-reasoning-alt"
+    figure_dir = ROOT / "output/defeasible-reasoning-v3"
     panels = []
     for pattern, title, filename in (
         (BOLTZMANN, "Boltzmann-weighted averaging", "boltzmann.png"),
@@ -152,7 +152,7 @@ def reasoning_tex(contexts):
         return r"""\colorbox{wash}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
 \centering\small
 Default defeasible inference\par\smallskip
-$\mathrm{Cite}(y,x)\overset{r_{1a}}{\Rightarrow}\mathrm{UP}(x,y)$
+$\mathrm{Cite}(y,x)\overset{r_{1}}{\Rightarrow}\mathrm{UP}(x,y)$
 \end{minipage}}\par"""
     return (
         r"{\small The diagrams show where each cue would bear on the schema if the indicated citation scope is confirmed.}\par\medskip "

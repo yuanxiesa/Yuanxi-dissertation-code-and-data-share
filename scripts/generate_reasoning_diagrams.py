@@ -8,8 +8,8 @@ import tempfile
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCES = ROOT / "img" / "diagram-sources"
-OUTPUT = ROOT / "dissertation" / "img" / "defeasible-reasoning-v1"
+SOURCES = Path(__file__).resolve().parent / "diagram-sources"
+OUTPUT = ROOT / "output" / "defeasible-reasoning-v1"
 DIAGRAMS = (
     "awareness",
     "introduction-only",

@@ -95,7 +95,7 @@ def visualization_tex(diagram, category, verdict):
         + r"\par\vspace{12pt}\textbf{Reasoning visualization}\par"
     )
     if diagram:
-        path = ROOT / "dissertation/img/defeasible-reasoning-v3" / diagram
+        path = ROOT / "output/defeasible-reasoning-v3" / diagram
         return rule + rf"\includegraphics[width=\linewidth]{{\detokenize{{{path}}}}}\par"
     return rule + DEFAULT_INFERENCE
 
