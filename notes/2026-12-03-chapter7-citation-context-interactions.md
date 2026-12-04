@@ -35,12 +35,12 @@ The paragraph and the Tzirakis example are in [7-contribution-4.tex](../disserta
 
 ## Figures and assessment cards
 
-The [alternate schema folder](../dissertation/img/defeasible-reasoning-alt/) contains the standalone diagrams without boxed rule summaries and with a solid rebuttal arrow. The [original schema folder](../dissertation/img/defeasible-reasoning/) preserves the earlier versions.
+The [alternate schema folder](../dissertation/img/defeasible-reasoning-v2/) contains the standalone diagrams without boxed rule summaries and with a solid rebuttal arrow. The [original schema folder](../dissertation/img/defeasible-reasoning-v1/) preserves the earlier versions.
 
-- [Averaging and other steps](../dissertation/img/defeasible-reasoning-alt/interaction-averaging-and-other-steps.png) shows the strict exception undercutting (b_1).
-- [Protocol and averaging](../dissertation/img/defeasible-reasoning-alt/interaction-protocol-and-averaging.png) shows direct support for step use and indirect support through (r_4).
-- [Protocol and other steps](../dissertation/img/defeasible-reasoning-alt/interaction-protocol-and-other-steps.png) shows protocol-use support alongside a rebuttal of step use.
-- [Introduction only and averaging](../dissertation/img/defeasible-reasoning-alt/interaction-introduction-only-and-averaging.png) shows (u_3) undercutting (r_{2a}) while the averaging citation directly supports step use.
+- [Averaging and other steps](../dissertation/img/defeasible-reasoning-v2/interaction-averaging-and-other-steps.png) shows the strict exception undercutting (b_1).
+- [Protocol and averaging](../dissertation/img/defeasible-reasoning-v2/interaction-protocol-and-averaging.png) shows direct support for step use and indirect support through (r_4).
+- [Protocol and other steps](../dissertation/img/defeasible-reasoning-v2/interaction-protocol-and-other-steps.png) shows protocol-use support alongside a rebuttal of step use.
+- [Introduction only and averaging](../dissertation/img/defeasible-reasoning-v2/interaction-introduction-only-and-averaging.png) shows (u_3) undercutting (r_{2a}) while the averaging citation directly supports step use.
 
 The [40 multi-context PNG cards](../output/keyword-assessment-cards/multi-context-png/) contain the numbered citation sentences, keyword highlights, publication-level keyword verdicts, and the alternate standalone diagrams. The composite schemas remain standalone. The earlier [40-case accrual table](../output/keyword-accrual/multi-context-analysis.html) is exploratory and predates the agreed exception.
 

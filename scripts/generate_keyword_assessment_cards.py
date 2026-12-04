@@ -11,8 +11,10 @@ import tempfile
 from generate_assessment_cards import ROOT, escape as tex_escape, read_rows
 
 
-def keyword_pattern(terms):
+def keyword_pattern(terms, *, plural_phrases=()):
     phrases = [re.escape(term).replace(r"\ ", r"\s+") for term in terms.split("; ")]
+    phrases.extend(re.escape(phrase).replace(r"\ ", r"\s+") + "s"
+                   for phrase in plural_phrases)
     phrases.sort(key=len, reverse=True)
     return re.compile(r"(?<!\w)(?:" + "|".join(phrases) + r")(?!\w)", re.IGNORECASE)
 
@@ -23,7 +25,10 @@ PROTOCOL_TERMS = (
 )
 BOLTZMANN = keyword_pattern("Boltzmann")
 PROTOCOL = keyword_pattern(PROTOCOL_TERMS)
-ELEVATING = keyword_pattern(f"Boltzmann; {PROTOCOL_TERMS}; Python script; Script D; script")
+ELEVATING = keyword_pattern(
+    f"Boltzmann; {PROTOCOL_TERMS}; Python script; Script D",
+    plural_phrases=("Python script",),
+)
 REDUCING = keyword_pattern(
     "density functional theory; DFT; geometry optimization; structural optimization; "
     "free energy calculation; MAE; CMAE; R²; R^2; R2; statistical error parameter; "
