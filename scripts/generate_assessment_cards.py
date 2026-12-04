@@ -16,6 +16,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
+DEFAULT_METADATA = ROOT / 'data/DOI-10-13012-b2idb-4610831_v3/Willoughby2014_286citing_publications.csv'
 DEMO_DOIS = ['10.1002/chir.23189', '10.1002/mrc.5234', '10.1002/mrc.4130',
              '10.1002/anie.201706532', '10.1007/s12272-020-01277-4']
 DIAGRAMS = {'Aware': 'AwareOfProblem Defeat Diagram.png',
@@ -62,6 +63,28 @@ def card_tex(row, metadata):
 \centering\vspace{14pt}No identified defeater\par\vspace{12pt}
 $\mathrm{Cite}(y,x)\Rightarrow\mathrm{UP}(x,y)$\par\vspace{12pt}
 Default inference remains defeasible.\vspace{14pt}\end{minipage}}'''
+    justification = '\n\\par\\vspace{\\baselineskip}\n'.join(message_tex(m) for m in messages)
+    return assessment_card_tex(author, title, row['DOI'], justification, visualization, row['verdict'])
+
+
+def assessment_card_tex(label, title, doi, justification, visualization, verdict,
+                        *, visualization_heading=r"\textbf{Reasoning Visualization}\par",
+                        single_column=False):
+    width = "4.15in" if single_column else "6.7in"
+    if single_column:
+        body = (
+            r"\RaggedRight\textbf{Justifications}\par" + "\n"
+            + justification + r"\par\vspace{12pt}{\color{ink!30}\hrule}\vspace{12pt}"
+            + visualization_heading + "\n" + visualization
+        )
+    else:
+        body = r'''\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\RaggedRight
+\textbf{Justifications}\par
+''' + justification + r'''
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
+''' + visualization_heading + '\n' + visualization + r'''
+\end{minipage}'''
     return r'''\documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -71,20 +94,14 @@ Default inference remains defeasible.\vspace{14pt}\end{minipage}}'''
 \definecolor{ink}{HTML}{243746}\definecolor{wash}{HTML}{F2F5F7}
 \setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\setlength{\fboxsep}{14pt}
 \begin{document}\begin{preview}
-\fcolorbox{ink}{white}{\begin{minipage}{6.7in}
+\fcolorbox{ink}{white}{\begin{minipage}{''' + width + r'''}
 {\Large\bfseries Assessment Card}\par
-\textbf{''' + escape(author) + '}\\par\n\\textit{' + escape(title) + r'''}\par
-{\small DOI: ''' + escape(row['DOI']) + r'''}\par
+\textbf{''' + escape(label) + '}\\par\n\\textit{' + escape(title) + r'''}\par
+{\small DOI: ''' + escape(doi) + r'''}\par
 \vspace{8pt}{\color{ink}\hrule}\vspace{12pt}
-\begin{minipage}[t]{0.46\linewidth}\vspace{0pt}\RaggedRight
-\textbf{Justifications}\par
-''' + '\n\\par\\vspace{\\baselineskip}\n'.join(message_tex(m) for m in messages) + r'''
-\end{minipage}\hfill
-\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
-\textbf{Reasoning Visualization}\par
-''' + visualization + r'''
-\end{minipage}\par\vspace{16pt}{\color{ink}\hrule}\vspace{9pt}
-{\large\bfseries Verdict: ''' + escape(row['verdict']) + r'''}
+''' + body + r'''
+\par\vspace{16pt}{\color{ink}\hrule}\vspace{9pt}
+{\large\bfseries Verdict: ''' + escape(verdict) + r'''}
 \end{minipage}}
 \end{preview}\end{document}
 '''
@@ -93,7 +110,7 @@ Default inference remains defeasible.\vspace{14pt}\end{minipage}}'''
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--csv', type=Path, default=ROOT / 'results/chpt6-results.csv')
-    parser.add_argument('--metadata', type=Path, default=ROOT / 'data/DOI-10-13012-b2idb-4610831_v3/Willoughby2014_286citing_publications.csv')
+    parser.add_argument('--metadata', type=Path, default=DEFAULT_METADATA)
     parser.add_argument('--output-dir', type=Path, default=ROOT / 'output/assessment-cards')
     group = parser.add_mutually_exclusive_group()
     group.add_argument('--all', action='store_true')

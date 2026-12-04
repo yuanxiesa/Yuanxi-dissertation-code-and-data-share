@@ -1,0 +1,122 @@
+DOI,citation,verdict,keyword,png
+10.1002/anie.201706532,"Matsuo et al., 2017",not at risk,DFT,001_10.1002_anie.201706532.png
+10.1002/anie.201810566,"Elkin et al., 2019",at medium risk,,002_10.1002_anie.201810566.png
+10.1002/anie.201902777,"Kutateladze et al., 2019",at medium risk,,003_10.1002_anie.201902777.png
+10.1002/cbdv.201700294,"Gandolfi et al., 2017",not at risk,GIAO,004_10.1002_cbdv.201700294.png
+10.1002/cbdv.202100707,"Liu et al., 2022",not at risk,conformational analysis,005_10.1002_cbdv.202100707.png
+10.1002/cjoc.202200383,"Gao et al., 2022",not at risk,R2,006_10.1002_cjoc.202200383.png
+10.1002/ejoc.202000158,"Pound et al., 2020",at medium risk,,007_10.1002_ejoc.202000158.png
+10.1002/mrc.4302,"Shin et al., 2015",at medium risk,,008_10.1002_mrc.4302.png
+10.1002/mrc.4411,"Teixeira and Alvarenga, 2016",at high risk,python script,009_10.1002_mrc.4411.png
+10.1002/mrc.4502,"Navarro‐Vázquez, 2017",at high risk,Boltzmann,010_10.1002_mrc.4502.png
+10.1002/mrc.4527,"Jeannerat, 2017",at medium risk,,011_10.1002_mrc.4527.png
+10.1002/mrc.4892,"Sousa et al., 2019",at high risk,Boltzmann,012_10.1002_mrc.4892.png
+10.1002/pssb.201800335,"Domokos et al., 2019",at medium risk,,013_10.1002_pssb.201800335.png
+10.1007/164_2022_617,"Hissong et al., 2022",at medium risk,,014_10.1007_164_2022_617.png
+10.1007/978-981-10-5966-7_17,"Kikuchi, 2018",at medium risk,,015_10.1007_978-981-10-5966-7_17.png
+10.1007/s00894-015-2639-8,"Vinţeler et al., 2015",at medium risk,,016_10.1007_s00894-015-2639-8.png
+10.1007/s00894-016-3172-0,"Buß and Koch, 2017",at high risk,Boltzmann,017_10.1007_s00894-016-3172-0.png
+10.1007/s10593-014-1489-0,"Karkhut et al., 2014",at medium risk,,018_10.1007_s10593-014-1489-0.png
+10.1016/b978-0-12-812364-5.00007-9,"Ismail et al., 2018",not at risk,DFT,019_10.1016_b978-0-12-812364-5.00007-9.png
+10.1016/j.apsb.2021.05.001,"Chen et al., 2021",at high risk,NMR calculation,020_10.1016_j.apsb.2021.05.001.png
+10.1016/j.bioorg.2020.104597,"Xiao et al., 2021",at medium risk,,021_10.1016_j.bioorg.2020.104597.png
+10.1016/j.bioorg.2022.106025,"Yang et al., 2022",not at risk,GIAO,022_10.1016_j.bioorg.2022.106025.png
+10.1016/j.crci.2019.10.006,"Hidayah and Abidin, 2019",at medium risk,,023_10.1016_j.crci.2019.10.006.png
+10.1016/j.ejmech.2022.114948,"Qi et al., 2023",not at risk,GIAO,024_10.1016_j.ejmech.2022.114948.png
+10.1016/j.fitote.2019.104466,"Hilario et al., 2020",not at risk,MAE,025_10.1016_j.fitote.2019.104466.png
+10.1016/j.fitote.2023.105546,"Pan et al., 2023",at medium risk,,026_10.1016_j.fitote.2023.105546.png
+10.1016/j.isci.2021.103384,"Zhu et al., 2021",at medium risk,,027_10.1016_j.isci.2021.103384.png
+10.1016/j.jcou.2017.06.012,"Venkatraman and Alsberg, 2017",at high risk,Boltzmann,028_10.1016_j.jcou.2017.06.012.png
+10.1016/j.jff.2017.07.036,"Hong et al., 2017",at medium risk,,029_10.1016_j.jff.2017.07.036.png
+10.1016/j.jmr.2018.08.009,"Stewart et al., 2018",at medium risk,,030_10.1016_j.jmr.2018.08.009.png
+10.1016/j.jorganchem.2018.03.014,"Baron et al., 2018",at high risk,Boltzmann,031_10.1016_j.jorganchem.2018.03.014.png
+10.1016/j.jphotochem.2018.04.039,"Karachi et al., 2018",not at risk,scaling,032_10.1016_j.jphotochem.2018.04.039.png
+10.1016/j.molstruc.2014.07.020,"Alkorta et al., 2014",at medium risk,,033_10.1016_j.molstruc.2014.07.020.png
+10.1016/j.molstruc.2015.08.028,"Resende et al., 2015",at high risk,python script,034_10.1016_j.molstruc.2015.08.028.png
+10.1016/j.molstruc.2018.03.050,"Moraes et al., 2018",not at risk,MAE,035_10.1016_j.molstruc.2018.03.050.png
+10.1016/j.molstruc.2018.10.064,"Previdi et al., 2019",at medium risk,,036_10.1016_j.molstruc.2018.10.064.png
+10.1016/j.molstruc.2020.128834,"Perić et al., 2020",not at risk,scaling,037_10.1016_j.molstruc.2020.128834.png
+10.1016/j.molstruc.2022.132883,"Claramunt et al., 2022",at medium risk,,038_10.1016_j.molstruc.2022.132883.png
+10.1016/j.phytochem.2018.10.022,"Gogineni et al., 2019",at medium risk,,039_10.1016_j.phytochem.2018.10.022.png
+10.1016/j.phytochem.2022.113136,"Xu et al., 2022",at high risk,Boltzmann,040_10.1016_j.phytochem.2022.113136.png
+10.1016/j.phytochem.2022.113278,"Cui et al., 2022",at high risk,Boltzmann,041_10.1016_j.phytochem.2022.113278.png
+10.1016/j.phytochem.2023.113690,"Zhai et al., 2023",at medium risk,,042_10.1016_j.phytochem.2023.113690.png
+10.1016/j.phytol.2015.07.004,"Genta-Jouve et al., 2015",not at risk,MAE,043_10.1016_j.phytol.2015.07.004.png
+10.1016/j.phytol.2023.03.005,"Yan et al., 2023",not at risk,GIAO,044_10.1016_j.phytol.2023.03.005.png
+10.1016/j.polymer.2022.125153,"Chen et al., 2022",not at risk,DFT,045_10.1016_j.polymer.2022.125153.png
+10.1016/j.tet.2019.03.056,"Gou et al., 2019",at medium risk,,046_10.1016_j.tet.2019.03.056.png
+10.1016/j.tet.2022.132955,"Gao et al., 2022",not at risk,PCM,047_10.1016_j.tet.2022.132955.png
+10.1016/j.tetlet.2018.02.031,"Su et al., 2018",at medium risk,,048_10.1016_j.tetlet.2018.02.031.png
+10.1021/acs.analchem.2c05145,"Wang et al., 2023",at medium risk,,049_10.1021_acs.analchem.2c05145.png
+10.1021/acs.energyfuels.1c04336,"Zhao et al., 2022",at medium risk,,050_10.1021_acs.energyfuels.1c04336.png
+10.1021/acs.jcim.2c01093,"Sethio et al., 2023",at medium risk,,051_10.1021_acs.jcim.2c01093.png
+10.1021/acs.jctc.0c00860,"Sethio et al., 2020",not at risk,geometry optimization,052_10.1021_acs.jctc.0c00860.png
+10.1021/acs.jmedchem.9b00716,"Balazs et al., 2019",not at risk,conformational analysis,053_10.1021_acs.jmedchem.9b00716.png
+10.1021/acs.jnatprod.0c00929,"Kleks et al., 2020",at medium risk,,054_10.1021_acs.jnatprod.0c00929.png
+10.1021/acs.jnatprod.1c00185,"Yin et al., 2021",at medium risk,,055_10.1021_acs.jnatprod.1c00185.png
+10.1021/acs.jnatprod.2c00151,"Jin et al., 2022",at medium risk,,056_10.1021_acs.jnatprod.2c00151.png
+10.1021/acs.jnatprod.2c00257,"Li et al., 2022",not at risk,DFT,057_10.1021_acs.jnatprod.2c00257.png
+10.1021/acs.jnatprod.2c00332,"Jiang et al., 2022",not at risk,DFT,058_10.1021_acs.jnatprod.2c00332.png
+10.1021/acs.jnatprod.2c01140,"Prebble et al., 2023",at medium risk,,059_10.1021_acs.jnatprod.2c01140.png
+10.1021/acs.jnatprod.3c00139,"Baxter et al., 2023",at medium risk,,060_10.1021_acs.jnatprod.3c00139.png
+10.1021/acs.jnatprod.5b00695,"Masullo et al., 2015",at medium risk,,061_10.1021_acs.jnatprod.5b00695.png
+10.1021/acs.jnatprod.6b00799,"Buevich and Elyashberg, 2016",at medium risk,,062_10.1021_acs.jnatprod.6b00799.png
+10.1021/acs.jnatprod.7b00587,"Robertson et al., 2017",at medium risk,,063_10.1021_acs.jnatprod.7b00587.png
+10.1021/acs.jnatprod.7b00807,"Tarazona et al., 2018",at medium risk,,064_10.1021_acs.jnatprod.7b00807.png
+10.1021/acs.jnatprod.7b00926,"Navarro-Vázquez et al., 2018",not at risk,GIAO,065_10.1021_acs.jnatprod.7b00926.png
+10.1021/acs.jnatprod.8b00234,"Khalfaoui et al., 2018",not at risk,DFT,066_10.1021_acs.jnatprod.8b00234.png
+10.1021/acs.jnatprod.8b00494,"Senadeera et al., 2018",at medium risk,,067_10.1021_acs.jnatprod.8b00494.png
+10.1021/acs.jnatprod.8b00567,"Garcellano et al., 2019",at medium risk,,068_10.1021_acs.jnatprod.8b00567.png
+10.1021/acs.jnatprod.8b00956,"Robertson et al., 2019",at medium risk,,069_10.1021_acs.jnatprod.8b00956.png
+10.1021/acs.jnatprod.8b01054,"Murata et al., 2019",not at risk,MAE,070_10.1021_acs.jnatprod.8b01054.png
+10.1021/acs.jnatprod.9b00173,"Guillen et al., 2019",not at risk,conformational analysis,071_10.1021_acs.jnatprod.9b00173.png
+10.1021/acs.jnatprod.9b00493,"Bracegirdle et al., 2019",not at risk,Conformational analysis,072_10.1021_acs.jnatprod.9b00493.png
+10.1021/acs.jnatprod.9b00551,"Jennings et al., 2019",at medium risk,,073_10.1021_acs.jnatprod.9b00551.png
+10.1021/acs.joc.0c01988,"Wender et al., 2020",at medium risk,,074_10.1021_acs.joc.0c01988.png
+10.1021/acs.joc.6b01431,"Mazur et al., 2016",at medium risk,,075_10.1021_acs.joc.6b01431.png
+10.1021/acs.joc.8b02724,"Chennamadhavuni et al., 2018",not at risk,DFT,076_10.1021_acs.joc.8b02724.png
+10.1021/acs.joc.9b01633,"Thrun et al., 2019",at medium risk,,077_10.1021_acs.joc.9b01633.png
+10.1021/acs.jpca.1c08687,"Semenov and Krivdin, 2021",not at risk,GIAO,078_10.1021_acs.jpca.1c08687.png
+10.1021/acs.jpcc.6b06155,"Graham et al., 2016",at medium risk,,079_10.1021_acs.jpcc.6b06155.png
+10.1021/acs.orglett.0c03565,"Hao et al., 2020",at high risk,NMR calculation,080_10.1021_acs.orglett.0c03565.png
+10.1021/acs.orglett.5b00902,"Rodríguez et al., 2015",at medium risk,,081_10.1021_acs.orglett.5b00902.png
+10.1021/acs.orglett.6b02832,"Rodríguez et al., 2016",not at risk,conformational search,082_10.1021_acs.orglett.6b02832.png
+10.1021/acs.orglett.7b03706,"Seitz et al., 2018",not at risk,conformational search,083_10.1021_acs.orglett.7b03706.png
+10.1021/acs.orglett.9b03216,"Bhandari Neupane et al., 2019",at medium risk,,084_10.1021_acs.orglett.9b03216.png
+10.1021/acschembio.5b00894,"Ito et al., 2016",at medium risk,,085_10.1021_acschembio.5b00894.png
+10.1021/ja508119d,"Olankitwanit et al., 2014",at medium risk,,086_10.1021_ja508119d.png
+10.1021/jacs.5b07858,"Wang et al., 2015",at high risk,Boltzmann,087_10.1021_jacs.5b07858.png
+10.1021/jacs.6b11081,"Mafra et al., 2017",not at risk,geometry optimization,088_10.1021_jacs.6b11081.png
+10.1021/jacs.8b01330,"Pan et al., 2018",at medium risk,,089_10.1021_jacs.8b01330.png
+10.1021/jacs.8b05459,"Rigling et al., 2018",at medium risk,,090_10.1021_jacs.8b05459.png
+10.1021/jacs.8b13481,"Zhu et al., 2019",at medium risk,,091_10.1021_jacs.8b13481.png
+10.1021/jacsau.1c00568,"Pokratath et al., 2022",at medium risk,,092_10.1021_jacsau.1c00568.png
+10.1021/np5002384,"Pauli et al., 2014",at medium risk,,093_10.1021_np5002384.png
+10.1021/ol501853y,"Kocsis and Brummond, 2014",at medium risk,,094_10.1021_ol501853y.png
+10.1038/s41467-019-12453-6,"Li et al., 2019",at medium risk,,095_10.1038_s41467-019-12453-6.png
+10.1038/s41596-018-0091-9,"Liu et al., 2019",at medium risk,,096_10.1038_s41596-018-0091-9.png
+10.1038/s41598-017-06005-5,"Pierens et al., 2017",not at risk,scaling,097_10.1038_s41598-017-06005-5.png
+10.1039/c4ob01251h,"Lavinda et al., 2014",at medium risk,,098_10.1039_c4ob01251h.png
+10.1039/c6ob00606j,"Trinh et al., 2016",at medium risk,,099_10.1039_c6ob00606j.png
+10.1039/c6qo00556j,"Wang and Tong, 2017",at medium risk,,100_10.1039_c6qo00556j.png
+10.1039/c6qo00620e,"Xu et al., 2017",at medium risk,,101_10.1039_c6qo00620e.png
+10.1039/c7ra06106d,"Gu et al., 2017",not at risk,GIAO,102_10.1039_c7ra06106d.png
+10.1039/c7sc01127j,"Nikolayevskiy et al., 2017",at medium risk,,103_10.1039_c7sc01127j.png
+10.1039/c8ob01813h,"Berrocal et al., 2018",at medium risk,,104_10.1039_c8ob01813h.png
+10.1039/c8qo00357b,"Meninno et al., 2018",at medium risk,,105_10.1039_c8qo00357b.png
+10.1039/c9an00950g,"He et al., 2019",not at risk,density functional theory,106_10.1039_c9an00950g.png
+10.1080/07391102.2015.1046937,"Zhan et al., 2016",at medium risk,,107_10.1080_07391102.2015.1046937.png
+10.1080/10286020.2020.1729135,"Bai et al., 2021",at high risk,Boltzmann,108_10.1080_10286020.2020.1729135.png
+10.1080/10286020.2022.2100359,"Li et al., 2023",at high risk,python script,109_10.1080_10286020.2022.2100359.png
+10.1080/14786419.2020.1869969,"Liao et al., 2022",at medium risk,,110_10.1080_14786419.2020.1869969.png
+10.1142/9781786344090_0003,"Bachrach, 2018",at medium risk,,111_10.1142_9781786344090_0003.png
+10.1177/1934578x20920042,"Phi Thi et al., 2020",not at risk,density functional theory,112_10.1177_1934578x20920042.png
+10.3389/fmicb.2022.950857,"Lv et al., 2022",not at risk,GIAO,113_10.3389_fmicb.2022.950857.png
+10.3390/md16060189,"Buedenbender et al., 2018",at medium risk,,114_10.3390_md16060189.png
+10.3390/md17060319,"Miguel-Gordo et al., 2019",at medium risk,,115_10.3390_md17060319.png
+10.3390/md17070423,"Neupane et al., 2019",not at risk,density functional theory,116_10.3390_md17070423.png
+10.3390/md20010052,"Afoullouss et al., 2022",not at risk,conformational analysis,117_10.3390_md20010052.png
+10.3390/molecules24213890,"Jennings et al., 2019",at medium risk,,118_10.3390_molecules24213890.png
+10.3390/molecules27248782,"Ren et al., 2022",not at risk,GIAO,119_10.3390_molecules27248782.png
+10.3762/bjoc.12.10,"Huang et al., 2016",not at risk,DFT,120_10.3762_bjoc.12.10.png
+10.3762/bjoc.13.245,"Boratyński, 2017",not at risk,DFT,121_10.3762_bjoc.13.245.png
