@@ -1,0 +1,16 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[
+    font=\Large,
+    claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,
+        minimum width=3.1cm,minimum height=1.35cm,inner xsep=11pt},
+    inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+        double=white,double distance=1.5pt}
+]
+\node[claim] (premise) at (0,0) {$\mathrm{Cite}(y,x)\land\mathrm{U}(x)$};
+\node[claim] (conclusion) at (7,0) {$\mathrm{UP}(x,y)$};
+\draw[inference] (premise.east) -- node[below=5pt] {$r_1(y,x)$} (conclusion.west);
+\end{tikzpicture}
+\end{document}

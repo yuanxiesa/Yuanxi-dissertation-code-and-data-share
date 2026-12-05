@@ -1,0 +1,26 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{attackred}{HTML}{B71919}
+
+\begin{document}
+\begin{tikzpicture}[
+    font=\Large,
+    claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,
+        minimum width=3.1cm,minimum height=1.35cm,inner xsep=11pt},
+    inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+        double=white,double distance=1.5pt}
+]
+\node[claim] (premise) at (3.7,0) {$\mathrm{Cite}(y,x)\land\mathrm{U}(x)$};
+\node[claim] (propagation) at (11.7,0) {$\mathrm{UP}(x,y)$};
+\draw[inference] (premise.east) -- node[below=5pt] {$r_1(y,x)$} (propagation.west);
+\coordinate (undercut) at ($(premise.east)!.5!(propagation.west)+(0,0.25)$);
+\node[claim,draw=attackred,fill=attackred!8] (awareness)
+    at ($(undercut)+(0,2.89)$)
+    {$\mathrm{AwareOfProblem}(y,x)$};
+\draw[attackred,line width=1.5pt,-{Bar[width=15pt]}]
+    (awareness.south -| undercut) --
+    node[right=6pt] {\textit{undercuts}}
+    (undercut);
+\end{tikzpicture}
+\end{document}

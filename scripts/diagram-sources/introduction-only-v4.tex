@@ -1,0 +1,32 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta,calc}
+\definecolor{attackred}{HTML}{B71919}
+\begin{document}
+\begin{tikzpicture}[
+    font=\Large,
+    claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,
+        minimum width=3.1cm,minimum height=1.35cm,inner xsep=11pt},
+    inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+        double=white,double distance=1.5pt},
+    conjunction/.style={draw,circle,line width=1pt,inner sep=3.5pt}
+]
+\node[claim] (cite) at (0,0) {$\mathrm{Cite}(y,x)$};
+\node[claim] (use) at (5,0) {$\mathrm{Use}(y,x)$};
+\node[conjunction] (joint) at (8.35,0) {$\land$};
+\node[claim] (unreliable) at (8.35,3.14) {$\mathrm{U}(x)$};
+\node[claim] (propagation) at (12.3,0) {$\mathrm{UP}(x,y)$};
+
+\draw[inference] (cite.east) -- node[below=5pt] {$r_{2a}(y,x)$} (use.west);
+\draw[line width=1pt] (use.east) -- (joint.west);
+\draw[line width=1pt] (unreliable.south) -- (joint.north);
+\draw[inference] (joint.east) -- node[below=5pt] {$r_{2b}(y,x)$} (propagation.west);
+\coordinate (undercut) at ($(cite.east)!.5!(use.west)+(0,0.25)$);
+\node[claim,draw=attackred,fill=attackred!8] (defeater)
+    at ($(undercut)+(0,2.89)$) {$\mathrm{IntroOnly}(y,x)$};
+\draw[attackred,line width=1.5pt,-{Bar[width=15pt]}]
+    (defeater.south) --
+    node[right=6pt] {\textit{undercuts}}
+    (undercut);
+\end{tikzpicture}
+\end{document}

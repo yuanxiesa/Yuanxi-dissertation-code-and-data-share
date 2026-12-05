@@ -21,6 +21,7 @@ DEMO_DOIS = ['10.1002/chir.23189', '10.1002/mrc.5234', '10.1002/mrc.4130',
              '10.1002/anie.201706532', '10.1007/s12272-020-01277-4']
 DIAGRAMS = {'Aware': 'awareness.png',
             'Review': 'review.png', 'IntroOnly': 'introduction-only.png'}
+DIAGRAM_DIR = ROOT / 'output/defeasible-reasoning-v4'
 
 
 def escape(text):
@@ -54,15 +55,13 @@ def card_tex(row, metadata):
                           'Publication ' + publication_label + ' (DOI:')
                 for m in messages]
     title = html.unescape(re.sub(r'<[^>]+>', '', metadata['Title']))
-    images = [ROOT / 'output/defeasible-reasoning-v1' / name for flag, name in DIAGRAMS.items() if row[flag] == 'y']
-    if images:
-        visualization = '\n\\par\\vspace{6pt}\n'.join(
-            r'\includegraphics[width=\linewidth]{\detokenize{' + str(p) + '}}' for p in images)
-    else:
-        visualization = r'''\vspace{20pt}\colorbox{wash}{\begin{minipage}{0.85\linewidth}
-\centering\vspace{14pt}No identified defeater\par\vspace{12pt}
-$\mathrm{Cite}(y,x)\Rightarrow\mathrm{UP}(x,y)$\par\vspace{12pt}
-Default inference remains defeasible.\vspace{14pt}\end{minipage}}'''
+    diagrams = [name for flag, name in DIAGRAMS.items() if row[flag] == 'y']
+    visualization = '\n\\par\\vspace{6pt}\n'.join(
+        r'\includegraphics[width=\linewidth]{\detokenize{' + str(DIAGRAM_DIR / name) + '}}'
+        for name in (diagrams or ['citation-to-propagation.png'])
+    )
+    if not diagrams:
+        visualization += r'\par\smallskip{\centering No identified defeater\par}'
     justification = '\n\\par\\vspace{\\baselineskip}\n'.join(message_tex(m) for m in messages)
     return assessment_card_tex(author, title, row['DOI'], justification, visualization, row['verdict'])
 

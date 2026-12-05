@@ -17,14 +17,17 @@
     relation/.style={font=\itshape\normalsize}
 }
 
-\newcommand{\usechain}{%
+\newcommand{\protocolchain}{%
     \node[claim] (cite) at (0,0) {$\mathrm{Cite}(y,x)$};
     \node[claim] (protocol) at (4.1,0) {$\mathrm{Use}(y,x)$};
+    \draw[flow] (cite.east) -- node[below=4pt] {$r_{2a}(y,x)$} (protocol.west);
+    \node[claim] (protocolup) at (4.1,-2.65) {$\mathrm{UP}(x,y)$};
+    \draw[flow] (protocol.south) --
+        node[right=4pt] {$r_{2b}(y,x)$} (protocolup.north);
+}
+\newcommand{\stepchain}{%
     \node[claim] (step) at (10.3,0) {$\mathrm{Use}(y,z)$};
     \node[claim] (up) at (14.8,0) {$\mathrm{UP}(z,y)$};
-    \draw[flow] (cite.east) -- node[below=4pt] {$r_{2a}(y,x)$} (protocol.west);
-    \draw[flow] (protocol.east) -- node[below=4pt,align=center]
-        {$r_4(y,x,z)$\\[-2pt]{\normalsize with $\mathrm{Use}(x,z)$}} (step.west);
     \draw[flow] (step.east) -- node[below=4pt] {$r_{2b}(y,z)$} (up.west);
 }
 \newcommand{\boltzmann}[1]{%
@@ -49,10 +52,10 @@
 
 % 1. A separate averaging citation makes the other-step rebuttal inapplicable.
 \begin{tikzpicture}
-    \usechain
+    \stepchain
     \boltzmann{10.3}
-    \otherstep{8.5}
-    \node[exception] (joint) at (6.5,-5.4) {
+    \otherstep{10.3}
+    \node[exception] (joint) at (10.3,-5.4) {
         $\begin{gathered}
           \text{Separate citation occurrences}\\[3pt]
           \mathrm{StepScopedToBoltzmann}(y,x)
@@ -63,23 +66,26 @@
         node[relation,right=4pt] {undercuts} (joint.north);
 \end{tikzpicture}
 
-% 2. Protocol-level support and direct step support converge through r4.
+% 2. Protocol and step citations support use at their respective levels.
 \begin{tikzpicture}
-    \usechain
+    \protocolchain
+    \stepchain
     \protocolsupport
     \boltzmann{10.3}
 \end{tikzpicture}
 
 % 3. Protocol-level support coexists with a rebuttal of use of the step.
 \begin{tikzpicture}
-    \usechain
+    \protocolchain
+    \stepchain
     \protocolsupport
-    \otherstep{8.5}
+    \otherstep{11.5}
 \end{tikzpicture}
 
-% 4. The introduction-only undercutter targets the indirect route.
+% 4. The introduction-only undercutter targets the default inference to protocol use.
 \begin{tikzpicture}
-    \usechain
+    \protocolchain
+    \stepchain
     \boltzmann{10.3}
     \node[attack] (intro) at (2.05,2.7)
         {$u_3(y,x):\quad\mathrm{IntroOnly}(y,x)\Rightarrow\neg r_{2a}(y,x)$};

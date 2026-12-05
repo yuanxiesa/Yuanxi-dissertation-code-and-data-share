@@ -1,0 +1,22 @@
+\documentclass[border=12pt]{standalone}
+\usepackage{amsmath,newtxtext,newtxmath,tikz}
+\usetikzlibrary{arrows.meta}
+\definecolor{supportgreen}{HTML}{17634F}
+\begin{document}
+\begin{tikzpicture}[
+  font=\Large,
+  claim/.style={draw=black,line width=1.2pt,rounded corners=9pt,
+    minimum width=3.1cm,minimum height=1.35cm,fill=white,align=center,
+    inner xsep=11pt},
+  inference/.style={-{Stealth[length=9pt,width=9pt]},line width=.65pt,
+    double=white,double distance=1.5pt}
+]
+\node[claim] (use) at (0,0) {$\mathrm{Use}(y,z)$};
+\node[claim] (up) at (5.25,0) {$\mathrm{UP}(z,y)$};
+\node[claim,draw=supportgreen,fill=supportgreen!8,inner sep=14pt]
+  (mention) at (0,2.85) {$\mathrm{StepScopedToBoltzmann}(y,x)$};
+\draw[inference] (use.east) -- node[below=5pt] {$r_{2b}(y,z)$} (up.west);
+\draw[inference,supportgreen] (mention.south) --
+  node[right=6pt,font=\itshape] {supports} (use.north);
+\end{tikzpicture}
+\end{document}
